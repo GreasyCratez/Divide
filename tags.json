@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "divide",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": [
+    "tremolo",
+    "stereo",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "tremolo",
+    "stereo"
+  ],
+  "vst3": "Fx|Modulation"
+}

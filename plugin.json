@@ -1,0 +1,47 @@
+{
+  "name": "Divide",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "GxDP",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "DIVIDE",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Rate"
+    },
+    {
+      "parameter": 2,
+      "label": "Depth"
+    },
+    {
+      "parameter": 6,
+      "label": "Mode"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Shape"
+    },
+    {
+      "parameter": 4,
+      "label": "Sym"
+    },
+    {
+      "parameter": 3,
+      "label": "Tone"
+    }
+  ],
+  "file32": "VST/divide-arm32.so",
+  "file64": "VST/divide-arm64.so",
+  "description": "Envelope-driven split-band optical tremolo",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
